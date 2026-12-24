@@ -1,0 +1,6 @@
+{
+  "name": "AFTERGLOW Studio — Release Kit Architecture",
+  "description": "A local-first creative direction and release kit workspace for independent alternative, post-rock, shoegaze, and instrumental musicians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
